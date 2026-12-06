@@ -50,3 +50,4 @@ Arduino-compatible **Joystick Shield V2.0** featuring a 2-axis analog thumbstick
 ## Files
 
 - [JOYSTICK_SHD_V2.0.pdf](JOYSTICK_SHD_V2.0.pdf) — Full board schematic
+- [joystick_shield_v2_example.ino](joystick_shield_v2_example/joystick_shield_v2_example.ino) — Arduino example defining all pins (`A0`–`A1`, `D2`–`D13`, `D0`–`D1`) and helper functions (`initJoystickShield`, `readJoystickX`, `readJoystickY`, `isButtonPressed`, `readButtonsMask`, `printShieldState`)
