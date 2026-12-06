@@ -234,9 +234,9 @@ Raspberry Pi RP2040 boards — [wiring](Raspberry/wiring.md):
 ### [SHIELDS](SHIELDS/README.md)
 Arduino shields — [wiring](SHIELDS/wiring.md):
 
-<a href="SHIELDS/Multi_Function_Shield/readme.md"><img src="SHIELDS/Multi_Function_Shield/shield.jpg" alt="Multi Function Shield" height="100"></a> <a href="SHIELDS/OPEN-SMART%20Rich%20Shield%20TWO/readme.md"><img src="SHIELDS/OPEN-SMART Rich Shield TWO/Front.webp" alt="OPEN-SMART Rich Shield TWO" height="100"></a>
+<a href="SHIELDS/Joystick/readme.md"><img src="SHIELDS/Joystick/joystick-shield-v2.webp" alt="Joystick Shield V2.0" height="100"></a> <a href="SHIELDS/Multi_Function_Shield/readme.md"><img src="SHIELDS/Multi_Function_Shield/shield.jpg" alt="Multi Function Shield" height="100"></a> <a href="SHIELDS/OPEN-SMART%20Rich%20Shield%20TWO/readme.md"><img src="SHIELDS/OPEN-SMART Rich Shield TWO/Front.webp" alt="OPEN-SMART Rich Shield TWO" height="100"></a>
 
-* [Joystick](SHIELDS/Joystick/)
+* [Joystick](SHIELDS/Joystick/readme.md)
 * [Multi Function Shield](SHIELDS/Multi_Function_Shield/readme.md)
 * [OPEN-SMART Rich Shield TWO](SHIELDS/OPEN-SMART%20Rich%20Shield%20TWO/readme.md)
 * [VS153-MP3](SHIELDS/VS153-MP3/readme.md)

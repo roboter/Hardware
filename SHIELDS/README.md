@@ -6,8 +6,9 @@ See [wiring.md](wiring.md) for general shield compatibility and wiring notes.
 
 ## Contents
 
-### [Joystick](Joystick/)
+### [Joystick](Joystick/readme.md)
 Joystick shield documentation and schematics ([JOYSTICK_SHD_V2.0.pdf](Joystick/JOYSTICK_SHD_V2.0.pdf)).
+<br/><img src="Joystick/joystick-shield-v2.webp" alt="Joystick Shield V2.0" width="256">
 
 ### [Multi_Function_Shield](Multi_Function_Shield/readme.md)
 Multi-function shield for Arduino - a popular educational shield featuring ([wiring.md](Multi_Function_Shield/wiring.md)):
